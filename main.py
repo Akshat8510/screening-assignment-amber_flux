@@ -78,3 +78,6 @@ async def get_summary():
         target = entry['target']
         summary[target] = summary.get(target, 0) + entry['units']
     return summary
+@app.get("/")
+async def root():
+    return {"message": "Agent Discovery API is running. Go to /docs for interactive testing."}
